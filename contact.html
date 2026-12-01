@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>संपर्क व लोकेशन | Contact & Location — Aashirwad Krashi Sewa Kendra</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@400;600;700;800&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="icon" type="image/jpeg" href="assets/images/logo.jpg">
+</head>
+<body>
+
+  <div class="topbar">
+    <div class="container topbar-inner">
+      <div class="topbar-left">
+        <span class="topbar-link">📍 <span data-i18n="topLocation">गौशाला रोड, रूपारखेड़ी (उज्जैन, म.प्र.)</span></span>
+        <span class="topbar-link">⏰ <span data-i18n="topHours">सुबह 8:00 – रात 8:00</span></span>
+      </div>
+      <div class="topbar-right">
+        <a class="topbar-link" href="tel:+919039692012">📞 +91 90396 92012</a>
+        <a class="topbar-link" href="https://www.instagram.com/aashirwadkrishi?dmpr=aGFpaHhzZHFnYm1v" target="_blank" rel="noopener">Instagram</a>
+        <a class="topbar-link" href="https://www.facebook.com/share/1CfUh33ZKf/" target="_blank" rel="noopener">Facebook</a>
+        <div class="lang-toggle">
+          <button type="button" class="lang-btn active" data-lang="hi">हिन्दी</button>
+          <button type="button" class="lang-btn" data-lang="en">English</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <div class="container navbar">
+      <a href="index.html" class="brand">
+        <img src="assets/images/logo.jpg" alt="Aashirwad Logo" class="brand-logo">
+        <div class="brand-text">
+          <span class="brand-name" data-lang-hi="आशीर्वाद कृषि सेवा केंद्र" data-lang-en="Aashirwad Krashi Sewa Kendra">आशीर्वाद कृषि सेवा केंद्र</span>
+          <span class="brand-tagline">A NEW BEGINNING <span>| ENDLESS POSSIBILITIES</span></span>
+        </div>
+      </a>
+
+      <ul id="nav-links" class="nav-links">
+        <li><a href="index.html" class="nav-link" data-i18n="navHome">होम</a></li>
+        <li><a href="products.html" class="nav-link" data-i18n="navProducts">दवाइयाँ व उत्पाद</a></li>
+        <li><a href="about.html" class="nav-link" data-i18n="navAbout">हमारे बारे में</a></li>
+        <li><a href="contact.html" class="nav-link active" data-i18n="navContact">संपर्क व लोकेशन</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <button type="button" id="nav-customer-btn" class="action-pill">
+          <span>👨‍🌾</span><span class="pill-label" data-i18n="btnCustomerLogin">ग्राहक लॉगिन</span>
+        </button>
+        <button type="button" id="nav-seller-btn" class="action-pill seller">
+          <span>🏪</span><span class="pill-label" data-i18n="btnSellerPortal">विक्रेता पोर्टल</span>
+        </button>
+        <button type="button" id="nav-cart-btn" class="action-pill cart">
+          <span>🛒</span><span class="pill-label" data-i18n="btnCart">कार्ट</span>
+          <span class="cart-badge">0</span>
+        </button>
+        <button type="button" id="mobile-menu-btn" class="mobile-menu-btn" aria-label="Menu">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <section class="page-banner">
+    <div class="container">
+      <h1 data-lang-hi="संपर्क करें व दुकान पर पधारें" data-lang-en="Contact & Visit Our Shop">संपर्क करें व दुकान पर पधारें</h1>
+      <p data-lang-hi="गौशाला रोड, रूपारखेड़ी · प्रतिदिन सुबह 8:00 बजे से रात 8:00 बजे तक खुला।" data-lang-en="Ghoshala Road, Roopakhedi, Makdon, Ujjain (MP) – 456668 · Open 8:00 AM – 8:00 PM Daily.">
+        गौशाला रोड, रूपारखेड़ी · प्रतिदिन सुबह 8:00 बजे से रात 8:00 बजे तक खुला।
+      </p>
+    </div>
+  </section>
+
+  <main class="section">
+    <div class="container two-col">
+      <!-- Contact Details & Live GPS Map -->
+      <div style="display:grid;gap:22px;">
+        <div class="info-box">
+          <h2 style="font-size:1.35rem;color:var(--green-900);margin-bottom:14px;" data-lang-hi="🏪 दुकान का पता व संपर्क विवरण" data-lang-en="🏪 Shop Address & Contact Info">🏪 दुकान का पता व संपर्क विवरण</h2>
+          <div style="display:grid;gap:12px;font-size:0.95rem;">
+            <p><strong>📍 <span data-lang-hi="पता:" data-lang-en="Address:">पता:</span></strong> <span data-lang-hi="गौशाला रोड, रूपारखेड़ी, तहसील माकड़ोन, जिला उज्जैन, मध्य प्रदेश – 456668" data-lang-en="Ghoshala Road, Roopakhedi, Tehsil Makdon, Dist. Ujjain, MP – 456668">गौशाला रोड, रूपारखेड़ी, तहसील माकड़ोन, जिला उज्जैन, मध्य प्रदेश – 456668</span></p>
+            <p><strong>🛰️ <span data-lang-hi="जीपीएस निर्देशांक:" data-lang-en="GPS Coordinates:">जीपीएस निर्देशांक:</span></strong> 23°28'30.4"N 75°58'09.8"E (23.475111, 75.969389)</p>
+            <p><strong>📞 <span data-lang-hi="कॉल व WhatsApp:" data-lang-en="Phone & WhatsApp:">कॉल व WhatsApp:</span></strong> <a href="tel:+919039692012" style="color:var(--saffron-700);font-weight:800;">+91 90396 92012</a></p>
+            <p><strong>⏰ <span data-lang-hi="खुलने का समय:" data-lang-en="Opening Hours:">खुलने का समय:</span></strong> <span data-lang-hi="सुबह 8:00 बजे – रात 8:00 बजे" data-lang-en="8:00 AM – 8:00 PM Daily">सुबह 8:00 बजे – रात 8:00 बजे</span></p>
+            <p><strong>📱 <span data-lang-hi="सोशल मीडिया:" data-lang-en="Social Media:">सोशल मीडिया:</span></strong>
+              <a href="https://www.instagram.com/aashirwadkrishi?dmpr=aGFpaHhzZHFnYm1v" target="_blank" rel="noopener" style="color:var(--green-800);font-weight:700;text-decoration:underline;">Instagram (@aashirwadkrishi)</a> ·
+              <a href="https://www.facebook.com/share/1CfUh33ZKf/" target="_blank" rel="noopener" style="color:var(--green-800);font-weight:700;text-decoration:underline;">Facebook Page</a>
+            </p>
+          </div>
+
+          <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:18px;">
+            <a href="tel:+919039692012" class="btn btn-primary">📞 <span data-lang-hi="अभी कॉल करें" data-lang-en="Call Now">अभी कॉल करें</span></a>
+            <a href="https://wa.me/919039692012" target="_blank" rel="noopener" class="btn btn-whatsapp">💬 <span data-lang-hi="WhatsApp चैट खोलें" data-lang-en="Open WhatsApp">WhatsApp चैट खोलें</span></a>
+            <a href="https://www.google.com/maps/search/?api=1&query=23.475111,75.969389" target="_blank" rel="noopener" class="btn btn-outline">🗺️ <span data-lang-hi="Google Maps में रास्ता देखें" data-lang-en="Open in Google Maps">Google Maps में रास्ता देखें</span></a>
+          </div>
+        </div>
+
+        <div class="info-box" style="padding:14px;">
+          <iframe
+            class="map-frame"
+            title="Aashirwad Krashi Sewa Kendra Roopakhedi GPS Map"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            src="https://maps.google.com/maps?q=23.475111,75.969389&z=15&output=embed">
+          </iframe>
+        </div>
+      </div>
+
+      <!-- Full WhatsApp Crop Guidance & Bulk Enquiry Form -->
+      <div class="info-box" style="border-top:5px solid var(--green-700);">
+        <span class="section-kicker green" data-lang-hi="फसल सलाह व थोक पूछताछ" data-lang-en="Crop Guidance & Bulk Enquiry">फसल सलाह व थोक पूछताछ</span>
+        <h2 style="font-size:1.45rem;margin-bottom:8px;" data-lang-hi="WhatsApp पर सीधी सलाह या भाव पूछें" data-lang-en="Message on WhatsApp for Guidance & Price">WhatsApp पर सीधी सलाह या भाव पूछें</h2>
+        <p style="color:var(--slate-600);font-size:0.92rem;margin-bottom:18px;" data-lang-hi="अपनी फसल, गाँव और कीट/मौसम संबंधी सवाल भरें — बटन दबाते ही आपका पूरा संदेश सीधे दुकान के WhatsApp (+91 90396 92012) पर खुल जाएगा।" data-lang-en="Fill your crop, village, and question below — submitting prepares a structured message directly to our shop WhatsApp (+91 90396 92012).">
+          अपनी फसल, गाँव और कीट/मौसम संबंधी सवाल भरें — बटन दबाते ही आपका पूरा संदेश सीधे दुकान के WhatsApp (+91 90396 92012) पर खुल जाएगा।
+        </p>
+
+        <form class="wa-guidance-form">
+          <div class="form-group">
+            <label data-lang-hi="फ़सल चुनें" data-lang-en="Select Crop">फ़सल चुनें</label>
+            <select name="crop" class="form-control">
+              <option value="सोयाबीन (Soybean)">सोयाबीन (Soybean - Kharif)</option>
+              <option value="गेहूँ (Wheat)">गेहूँ (Wheat - Rabi)</option>
+              <option value="सब्ज़ियाँ (Vegetables)">सब्ज़ियाँ (मिर्च / टमाटर / भिंडी / बैंगन)</option>
+              <option value="चना / तुअर (Pulses)">चना / तुअर / अन्य फसल</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label data-lang-hi="समस्या / विषय" data-lang-en="Issue / Topic">समस्या / विषय</label>
+            <select name="issue" class="form-control">
+              <option value="इल्ली / गर्डल बीटल / सेमीलूपर">इल्ली / गर्डल बीटल / सेमीलूपर</option>
+              <option value="माहू / सफेद मक्खी / थ्रिप्स">माहू (Aphids) / सफेद मक्खी / थ्रिप्स</option>
+              <option value="दवाई का भाव व पैक साइज़ जानकारी">दवाई का भाव व पैक साइज़ जानकारी</option>
+              <option value="थोक (Bulk) ऑर्डर पूछताछ">बड़े किसान / थोक (Bulk) ऑर्डर पूछताछ</option>
+              <option value="मौसम व घोल मिलाने की सलाह">मौसम (बारिश/बदली) व दो दवाइयाँ मिलाने की सलाह</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label data-lang-hi="आपका गाँव" data-lang-en="Your Village">आपका गाँव</label>
+            <input type="text" name="village" class="form-control" required data-ph-hi="जैसे: रूपारखेड़ी, लसुलीया हमीर, चरली..." data-ph-en="e.g. Roopakhedi, Lasuliya Hamir, Charli..." placeholder="जैसे: रूपारखेड़ी, लसुलीया हमीर, चरली...">
+          </div>
+          <div class="form-group">
+            <label data-lang-hi="आपका सवाल या दवाई का नाम (वैकल्पिक)" data-lang-en="Additional Details or Product Name (Optional)">आपका सवाल या दवाई का नाम (वैकल्पिक)</label>
+            <textarea name="notes" rows="4" class="form-control" data-ph-hi="जैसे: 5 एकड़ सोयाबीन के लिए Ampligo या Celcron का भाव और सही डोज़ बताएं..." data-ph-en="e.g. Please share rate and dosage for Ampligo or Celcron for 5 acres of Soybean..."></textarea>
+          </div>
+          <button type="submit" class="btn btn-whatsapp btn-lg" style="width:100%;">
+            💬 <span data-lang-hi="WhatsApp पर मार्गदर्शन पाएं" data-lang-en="Send Message on WhatsApp">WhatsApp पर मार्गदर्शन पाएं</span>
+          </button>
+        </form>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-brand">
+            <img src="assets/images/logo.jpg" alt="Aashirwad Logo">
+            <div>
+              <strong style="color:#fff;font-size:1.05rem;display:block;">Aashirwad Krashi Sewa Kendra</strong>
+              <span style="font-size:0.78rem;color:#86efac;">A New Beginning | Endless Possibilities</span>
+            </div>
+          </div>
+          <p style="font-size:0.88rem;">Ghoshala Road, Roopakhedi, Tehsil Makdon, Ujjain (MP) – 456668.</p>
+        </div>
+        <div>
+          <h4 data-lang-hi="पेज" data-lang-en="Pages">पेज</h4>
+          <ul class="footer-links">
+            <li><a href="index.html" data-i18n="navHome">होम</a></li>
+            <li><a href="products.html" data-i18n="navProducts">दवाइयाँ व उत्पाद</a></li>
+            <li><a href="about.html" data-i18n="navAbout">हमारे बारे में</a></li>
+            <li><a href="contact.html" data-i18n="navContact">संपर्क व लोकेशन</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 data-lang-hi="संपर्क" data-lang-en="Contact">संपर्क</h4>
+          <ul class="footer-links">
+            <li>📞 <a href="tel:+919039692012">+91 90396 92012</a></li>
+            <li>⏰ 8:00 AM – 8:00 PM Daily</li>
+          </ul>
+        </div>
+        <div>
+          <h4 data-lang-hi="सोशल मीडिया" data-lang-en="Social">सोशल मीडिया</h4>
+          <ul class="footer-links">
+            <li><a href="https://www.instagram.com/aashirwadkrishi?dmpr=aGFpaHhzZHFnYm1v" target="_blank" rel="noopener">Instagram (@aashirwadkrishi)</a></li>
+            <li><a href="https://www.facebook.com/share/1CfUh33ZKf/" target="_blank" rel="noopener">Facebook Page</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2021–2026 Aashirwad Krashi Sewa Kendra, Roopakhedi.</span>
+        <span>GPS: 23°28'30.4"N 75°58'09.8"E</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

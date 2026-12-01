@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>उत्पाद कैटलॉग | Products — Aashirwad Krashi Sewa Kendra</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@400;600;700;800&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="icon" type="image/jpeg" href="assets/images/logo.jpg">
+</head>
+<body>
+
+  <div class="topbar">
+    <div class="container topbar-inner">
+      <div class="topbar-left">
+        <span class="topbar-link">📍 <span data-i18n="topLocation">गौशाला रोड, रूपारखेड़ी (उज्जैन, म.प्र.)</span></span>
+        <span class="topbar-link">⏰ <span data-i18n="topHours">सुबह 8:00 – रात 8:00</span></span>
+      </div>
+      <div class="topbar-right">
+        <a class="topbar-link" href="tel:+919039692012">📞 +91 90396 92012</a>
+        <a class="topbar-link" href="https://www.instagram.com/aashirwadkrishi?dmpr=aGFpaHhzZHFnYm1v" target="_blank" rel="noopener">Instagram</a>
+        <a class="topbar-link" href="https://www.facebook.com/share/1CfUh33ZKf/" target="_blank" rel="noopener">Facebook</a>
+        <div class="lang-toggle">
+          <button type="button" class="lang-btn active" data-lang="hi">हिन्दी</button>
+          <button type="button" class="lang-btn" data-lang="en">English</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <div class="container navbar">
+      <a href="index.html" class="brand">
+        <img src="assets/images/logo.jpg" alt="Aashirwad Logo" class="brand-logo">
+        <div class="brand-text">
+          <span class="brand-name" data-lang-hi="आशीर्वाद कृषि सेवा केंद्र" data-lang-en="Aashirwad Krashi Sewa Kendra">आशीर्वाद कृषि सेवा केंद्र</span>
+          <span class="brand-tagline">A NEW BEGINNING <span>| ENDLESS POSSIBILITIES</span></span>
+        </div>
+      </a>
+
+      <ul id="nav-links" class="nav-links">
+        <li><a href="index.html" class="nav-link" data-i18n="navHome">होम</a></li>
+        <li><a href="products.html" class="nav-link active" data-i18n="navProducts">दवाइयाँ व उत्पाद</a></li>
+        <li><a href="about.html" class="nav-link" data-i18n="navAbout">हमारे बारे में</a></li>
+        <li><a href="contact.html" class="nav-link" data-i18n="navContact">संपर्क व लोकेशन</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <button type="button" id="nav-customer-btn" class="action-pill">
+          <span>👨‍🌾</span><span class="pill-label" data-i18n="btnCustomerLogin">ग्राहक लॉगिन</span>
+        </button>
+        <button type="button" id="nav-seller-btn" class="action-pill seller">
+          <span>🏪</span><span class="pill-label" data-i18n="btnSellerPortal">विक्रेता पोर्टल</span>
+        </button>
+        <button type="button" id="nav-cart-btn" class="action-pill cart">
+          <span>🛒</span><span class="pill-label" data-i18n="btnCart">कार्ट</span>
+          <span class="cart-badge">0</span>
+        </button>
+        <button type="button" id="mobile-menu-btn" class="mobile-menu-btn" aria-label="Menu">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <section class="page-banner">
+    <div class="container" style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:16px;">
+      <div>
+        <h1 data-lang-hi="दवाइयाँ व कीटनाशक कैटलॉग" data-lang-en="Insecticides & Crop Protection Catalog">दवाइयाँ व कीटनाशक कैटलॉग</h1>
+        <p data-lang-hi="सभी पैक साइज़ उपलब्ध · असली कंपनी उत्पाद · कार्ट में जोड़ें या ताज़ा रेट जानने के लिए सीधे कॉल करें।" data-lang-en="All pack sizes stocked · Genuine branded & bio-pesticides · Add to Enquiry Cart or Call Seller for live rates.">
+          सभी पैक साइज़ उपलब्ध · असली कंपनी उत्पाद · कार्ट में जोड़ें या ताज़ा रेट जानने के लिए सीधे कॉल करें।
+        </p>
+      </div>
+      <button type="button" class="btn btn-primary" data-open-seller>
+        ➕ <span data-lang-hi="विक्रेता: नया उत्पाद अपलोड करें" data-lang-en="Seller: Upload Product">विक्रेता: नया उत्पाद अपलोड करें</span>
+      </button>
+    </div>
+  </section>
+
+  <main class="section">
+    <div class="container">
+      <div class="catalog-toolbar">
+        <div class="search-box">
+          <span class="search-icon">🔍</span>
+          <input type="search" id="catalog-search-input" data-ph-hi="दवाई का नाम, रसायन (Profenofos/Lambda) या फसल (सोयाबीन/गेहूँ) खोजें..." data-ph-en="Search product, technical name, crop (Soybean/Wheat) or pest..." placeholder="दवाई का नाम, रसायन (Profenofos/Lambda) या फसल खोजें...">
+        </div>
+        <div class="filter-pills">
+          <button type="button" class="filter-pill active" data-cat-filter="all" data-lang-hi="सभी उत्पाद" data-lang-en="All">सभी उत्पाद</button>
+          <button type="button" class="filter-pill" data-cat-filter="insecticide" data-lang-hi="कीटनाशक" data-lang-en="Insecticides">कीटनाशक</button>
+          <button type="button" class="filter-pill" data-cat-filter="soybean" data-lang-hi="🌱 सोयाबीन" data-lang-en="🌱 Soybean">🌱 सोयाबीन</button>
+          <button type="button" class="filter-pill" data-cat-filter="wheat" data-lang-hi="🌾 गेहूँ" data-lang-en="🌾 Wheat">🌾 गेहूँ</button>
+          <button type="button" class="filter-pill" data-cat-filter="bio" data-lang-hi="🌿 जैविक / Bio" data-lang-en="🌿 Bio-Pesticide">🌿 जैविक / Bio</button>
+          <button type="button" class="filter-pill" data-cat-filter="seller" data-lang-hi="🏪 विक्रेता अपलोड" data-lang-en="🏪 Seller Added">🏪 विक्रेता अपलोड</button>
+        </div>
+      </div>
+
+      <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:18px;flex-wrap:wrap;gap:10px;">
+        <span id="catalog-count-label" style="font-weight:700;color:var(--slate-700);"></span>
+        <span style="font-size:0.86rem;color:var(--saffron-700);font-weight:700;" data-lang-hi="📞 भाव और थोक छूट के लिए कॉल करें: +91 90396 92012" data-lang-en="📞 Call for Price & Bulk Orders: +91 90396 92012">📞 भाव और थोक छूट के लिए कॉल करें: +91 90396 92012</span>
+      </div>
+
+      <div id="catalog-products-grid" class="products-grid"></div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-brand">
+            <img src="assets/images/logo.jpg" alt="Aashirwad Logo">
+            <div>
+              <strong style="color:#fff;font-size:1.05rem;display:block;">Aashirwad Krashi Sewa Kendra</strong>
+              <span style="font-size:0.78rem;color:#86efac;">A New Beginning | Endless Possibilities</span>
+            </div>
+          </div>
+          <p style="font-size:0.88rem;" data-lang-hi="गौशाला रोड, रूपारखेड़ी — शुद्ध कीटनाशक और सच्ची सलाह का भरोसेमंद केंद्र।" data-lang-en="Ghoshala Road, Roopakhedi — Trusted center for genuine insecticides and honest crop guidance.">गौशाला रोड, रूपारखेड़ी — शुद्ध कीटनाशक और सच्ची सलाह का भरोसेमंद केंद्र।</p>
+        </div>
+        <div>
+          <h4 data-lang-hi="पेज" data-lang-en="Navigation">पेज</h4>
+          <ul class="footer-links">
+            <li><a href="index.html" data-i18n="navHome">होम</a></li>
+            <li><a href="products.html" data-i18n="navProducts">दवाइयाँ व उत्पाद</a></li>
+            <li><a href="about.html" data-i18n="navAbout">हमारे बारे में</a></li>
+            <li><a href="contact.html" data-i18n="navContact">संपर्क व लोकेशन</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 data-lang-hi="संपर्क" data-lang-en="Contact">संपर्क</h4>
+          <ul class="footer-links">
+            <li>📞 <a href="tel:+919039692012">+91 90396 92012</a></li>
+            <li>⏰ 8:00 AM – 8:00 PM Daily</li>
+          </ul>
+        </div>
+        <div>
+          <h4 data-lang-hi="सोशल मीडिया" data-lang-en="Social">सोशल मीडिया</h4>
+          <ul class="footer-links">
+            <li><a href="https://www.instagram.com/aashirwadkrishi?dmpr=aGFpaHhzZHFnYm1v" target="_blank" rel="noopener">Instagram (@aashirwadkrishi)</a></li>
+            <li><a href="https://www.facebook.com/share/1CfUh33ZKf/" target="_blank" rel="noopener">Facebook Page</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2021–2026 Aashirwad Krashi Sewa Kendra, Roopakhedi.</span>
+        <span>Always read product labels & follow recommended dosage.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
